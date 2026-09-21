@@ -5,12 +5,26 @@
 ## Two minutes to your first chain
 
 1. Select a layer and press **G**. The **Layer: _name_** tab is that layer's chain.
-2. Right-click the canvas → **Utility → Layer input**. That node is the layer's own picture.
+2. Right-click the canvas → **Sources → Layer input**. That node is the layer's own picture.
 3. Right-click → **Effects → Transform**.
 4. Drag from **Layer input** to Transform, then from Transform to **Output**.
 5. Click Transform and move **scale**. The layer shrinks and the layers beneath show around it.
 
-Nothing happens until a chain reaches its **Output**, so building one never blanks a layer. Hover a wire and click the **×** to remove it. A layer with a chain wears a diamond in the layer list, filled when active and hollow when not. The master chain gets its own **Master** row.
+Nothing happens until a chain reaches its **Output**, so building one never blanks a layer. To remove a wire, right-click it; hovering one says so. A layer with a chain wears a diamond in the layer list, filled when active and hollow when not. The master chain gets its own **Master** row.
+
+## What you get to work with
+
+Sixteen nodes, and every Float on them can be driven by an oscillator or by the music.
+
+- **Shape it:** Transform, Mirror, Kaleidoscope, Pixelate
+- **Grade it:** Levels, Hue Drift, Palette Map, Key
+- **Rough it up:** Blur, Edge, Chromatic Aberration, Scanlines
+- **From nothing:** Noise Field, Gradient, Solid
+- **Plumbing:** Layer input, Mix, Feedback, Anchor, Output
+
+**Key** is the one to know about. It turns dark into transparent, which is what lets a particle layer sit on top of another one at all (see below). **Anchor** is a bend in a wire: drop one in a wire's path to route a patch around a node instead of across it. It renders nothing and is not counted in the layer's badge.
+
+Every parameter and its range is in [the tutorial's node table](https://github.com/kevinraymond/fosfora/blob/main/docs/TUTORIALS.md#the-nodes).
 
 ## Recipes
 
@@ -80,6 +94,8 @@ Every clip below was filmed from the running app. Each has a preset you can load
 ## What filming these taught us
 
 **To *place* a layer cleanly, it needs real transparency.** The overlay effects have it: Astrolabe, Reticle, Limn, Tessera, Bezel, Intarsia and Fenestra. A particle effect's "black" is really a dim haze, so shrinking one leaves a visible box around it whatever blend mode or opacity you choose. Put the particles *underneath* and place an overlay effect on top.
+
+That box is what the **Key** node was built for. Put one in front of the Transform and the haze becomes real transparency, so a particle layer can be the placed layer after all.
 
 ## Good to know
 
