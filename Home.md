@@ -25,6 +25,19 @@ This wiki is the picture-first tour: what it can look like, and how to get there
 
 Want to make your own? [Writing your own effects](Writing-your-own-effects).
 
+## Guided tours
+
+Four short tours show you around the interface one part at a time: the part being explained stays lit and the rest of the window dims. **First run** starts by itself the first time you open Fosfora, and all four are under **Tours** at the top right, or in Setup ▸ Tutorials. Esc or *Skip tour* ends one at any point.
+
+<img src="https://github.com/kevinraymond/fosfora/releases/download/demo-assets/tour-first-run.webp" width="100%" alt="First run, step 1 of 5: the audio input is lit and the rest of the window is dimmed, with a note beside it">
+
+<sub>First run, step 1 of 5: choosing what it listens to. Footage in the stack: Free Stock video by <a href="http://www.videezy.com/">Videezy</a>.</sub>
+
+- **First run**: choose what it listens to, find an effect, read the stack, shape it, save it.
+- **Bindings**: make a control follow the bass, a MIDI knob or an OSC message.
+- **Chains**: build a trama node chain on a layer, and on the master.
+- **Layers and blending**: stack layers, blend each onto the ones beneath, and finish the mix on Master.
+
 ## Requests and bug reports
 
 Something broken, or something you wish it did? Please [open an issue](https://github.com/kevinraymond/fosfora/issues/new/choose). There is a form for a bug, a feature and a new effect.
