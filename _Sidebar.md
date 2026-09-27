@@ -9,4 +9,4 @@
 - [Writing your own effects](Writing-your-own-effects)
 
 ---
-[Manual](https://github.com/kevinraymond/fosfora/blob/main/docs/README.md) · [Releases](https://github.com/kevinraymond/fosfora/releases)
+[Manual](https://github.com/kevinraymond/fosfora/blob/main/docs/README.md) · [Releases](https://github.com/kevinraymond/fosfora/releases) · [Request a feature or fix](https://github.com/kevinraymond/fosfora/issues/new/choose)

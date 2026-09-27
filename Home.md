@@ -1,5 +1,9 @@
 <img src="https://raw.githubusercontent.com/kevinraymond/fosfora/main/assets/media/hero.webp" alt="Fosfora reacting to music" width="100%">
 
+<img src="https://raw.githubusercontent.com/kevinraymond/fosfora/main/assets/media/ui.webp" alt="The Fosfora v2 interface: the layer stack, an effect's controls, the output and the effect catalog" width="100%">
+
+<sub>The v2 interface: Fluvid over a dancer video and Aurora. Footage: Free Stock video by <a href="http://www.videezy.com/">Videezy</a>.</sub>
+
 **Fosfora** is an audio-reactive visual engine: effects that listen, layers that blend, and node chains that bend them. All of it is live, and all of it is driven by the music.
 
 This wiki is the picture-first tour: what it can look like, and how to get there. The full manual lives in the repo's [docs](https://github.com/kevinraymond/fosfora/blob/main/docs/README.md); every page here links into it for the details. Downloads are on the [releases page](https://github.com/kevinraymond/fosfora/releases/latest).
@@ -21,4 +25,8 @@ This wiki is the picture-first tour: what it can look like, and how to get there
 
 Want to make your own? [Writing your own effects](Writing-your-own-effects).
 
-<sub>New in v1.37.0: trama node chains. See the [release notes](https://github.com/kevinraymond/fosfora/releases/tag/v1.37.0).</sub>
+## Requests and bug reports
+
+Something broken, or something you wish it did? Please [open an issue](https://github.com/kevinraymond/fosfora/issues/new/choose). There is a form for a bug, a feature and a new effect.
+
+<sub>New in v2.0.0: a new interface, with Perform, Build and Setup workspaces. See the [release notes](https://github.com/kevinraymond/fosfora/releases/tag/v2.0.0).</sub>
